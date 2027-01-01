@@ -147,6 +147,7 @@
     - id: SheetOfficePaper
     - id: WeaponMiniEnergyGun
     - id: PlantAnalyzerCartridge
+    - id: ClothingOuterEVASuitHop # Sunrise-Edit - добавляем скафандр главы персонала.
     # Sunrise-end
 
 - type: entity
@@ -295,6 +296,7 @@
     - id: ClothingHeadsetAltScience
     - id: DoorRemoteResearch
     - id: HandTeleporter
+    - id: FishHandheldResearchConsole # Fish-edit: портативная исследовательская консоль НРа
     - id: RubberStampRd
     - id: PlushieLizardJobResearchdirector
       prob: 0.02

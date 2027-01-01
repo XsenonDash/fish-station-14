@@ -1,6 +1,6 @@
 - type: gameMap
   id: FishIrefit
-  mapName: 'Irefit Station'
+  mapName: 'Ирефит'
   mapPath: /Maps/_Fish/Station/Irefit.yml
   maxRandomOffset: 0
   randomRotation: false
@@ -54,6 +54,8 @@
         - Examination
         - StationGoalPolymorph
         - VirusFlesh
+        - FishAutoinjectors
+        - FishAutoinjectorsHard
       - type: StationJobs
         availableJobs:
           #command
@@ -97,6 +99,7 @@
           Warden: [ 2, 2 ]
           SeniorOfficer: [ 1, 1 ]
           Detective: [ 2, 2 ]
+          FishInvestigativeOfficer: [ 1, 1 ]
           Brigmedic: [ 1, 1 ]
           SecurityPilot: [ 2, 2 ]
           SecurityOfficer: [ 5, 6 ]

@@ -1,5 +1,3 @@
-using Robust.Shared.Audio;
-
 namespace Content.Shared._Sunrise.AnnouncementSpeaker.Components;
 
 /// <summary>
@@ -13,7 +11,7 @@ public sealed partial class AnnouncementSpeakerComponent : Component
     /// The range at which this speaker can be heard from.
     /// </summary>
     [DataField("range")]
-    public float Range = 20f;
+    public float Range = 25f;
 
     /// <summary>
     /// Whether this speaker is currently enabled.
@@ -25,8 +23,7 @@ public sealed partial class AnnouncementSpeakerComponent : Component
     /// Volume modifier for announcements played through this speaker.
     /// </summary>
     [DataField("volumeModifier")]
-    // Fish-edit - уменьшено в 2 раза громкость по умолчанию
-    public float VolumeModifier = 0.5f;
+    public float VolumeModifier = 1.0f;
 
     /// <summary>
     /// Whether this speaker requires power to function.

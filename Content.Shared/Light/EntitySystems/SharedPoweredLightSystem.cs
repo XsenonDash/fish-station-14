@@ -17,6 +17,7 @@ using Content.Shared.Storage.EntitySystems;
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Containers;
 using Robust.Shared.Timing;
+using Content.Shared._Sunrise.Light.Visualizers; // Sunrise-Edit - состояние и питание искр светильника
 
 namespace Content.Shared.Light.EntitySystems;
 
@@ -282,13 +283,23 @@ public abstract partial class SharedPoweredLightSystem : EntitySystem
             SetLight(uid, false, light: light);
             powerReceiver.Load = 0;
             _appearance.SetData(uid, PoweredLightVisuals.BulbState, PoweredLightState.Empty, appearance);
+            // Sunrise added start - обновление визуала искр после изменения состояния лампы
+            RaiseLocalEvent(uid, new SunrisePoweredLightSparksUpdatedEvent());
+            // Sunrise added end
             return;
         }
 
+        // Fish-start: Проверка временного подавления светильника нетраннером.
+        var enabledEvent = new GetPoweredLightEnabledEvent(light.On);
+        RaiseLocalEvent(uid, ref enabledEvent);
+        // Fish-end
         switch (lightBulb.State)
         {
             case LightBulbState.Normal:
-                if (powerReceiver.Powered && light.On)
+                // Fish-start: Учитываем подавление светильника.
+                // if (powerReceiver.Powered && light.On)
+                if (powerReceiver.Powered && enabledEvent.Enabled)
+                // Fish-end
                 {
                     SetLight(uid, true, lightBulb.Color, light, lightBulb.LightRadius, lightBulb.LightEnergy, lightBulb.LightSoftness);
                     _appearance.SetData(uid, PoweredLightVisuals.BulbState, PoweredLightState.On, appearance);
@@ -316,7 +327,20 @@ public abstract partial class SharedPoweredLightSystem : EntitySystem
                 break;
         }
 
-        powerReceiver.Load = (light.On && lightBulb.State == LightBulbState.Normal) ? lightBulb.PowerUse : 0;
+        // Fish-start: Сбрасываем нагрузку при подавлении.
+        // powerReceiver.Load = (light.On && lightBulb.State == LightBulbState.Normal) ? lightBulb.PowerUse : 0;
+        powerReceiver.Load = (enabledEvent.Enabled && lightBulb.State == LightBulbState.Normal) ? lightBulb.PowerUse : 0;
+        // Fish-end
+        // Sunrise added start - ненулевая нагрузка позволяет отличить обесточенную разбитую лампу от запитанной
+        // Fish-start: Учитываем подавление светильника при расчёте нагрузки разбитой лампы.
+        // if (light.On && lightBulb.State == LightBulbState.Broken && HasComp<SunrisePoweredLightSparksComponent>(uid))
+        if (enabledEvent.Enabled && lightBulb.State == LightBulbState.Broken && HasComp<SunrisePoweredLightSparksComponent>(uid))
+        // Fish-end
+            powerReceiver.Load = SunrisePoweredLightSparksComponent.BrokenPowerLoad;
+        // Sunrise added end
+        // Sunrise added start - обновление визуала искр после изменения состояния лампы
+        RaiseLocalEvent(uid, new SunrisePoweredLightSparksUpdatedEvent());
+        // Sunrise added end
     }
 
     /// <summary>

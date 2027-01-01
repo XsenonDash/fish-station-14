@@ -1935,3 +1935,706 @@
     message: КПБ получили дополнительный слот для модулей. В инструментальном модуле мультитул заменён на омни-инструмент.
   id: 198
   url: https://github.com/makura-games/fish-station/pull/694
+- author: dngcher
+  time: '2026-11-24T23:10:21.0000000+00:00'
+  changes:
+  - type: Add
+    message: 7 новых видов мостиков (которые Catwalk)
+  id: 199
+  url: https://github.com/makura-games/fish-station/pull/483
+  media:
+  - url: https://github.com/user-attachments/assets/78c6e106-4d6a-481b-ba1f-4e63b53539a9
+    description: image
+- author: TiFeRi
+  time: '2026-11-24T23:12:26.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Расширение дворфийского словаря
+  id: 200
+  url: https://github.com/makura-games/fish-station/pull/632
+- author: TiFeRi
+  time: '2026-11-25T22:06:17.0000000+00:00'
+  changes:
+  - type: Add
+    message: 'Тэги для цветков в баунти в карго: букеты и подсолнух.'
+  id: 201
+  url: https://github.com/makura-games/fish-station/pull/699
+- author: KrytoiChuvaaak
+  time: '2026-11-25T22:42:32.0000000+00:00'
+  changes:
+  - type: Fix
+    message: Перчатки теперь надеваются вместе с комплектом ОБР.
+  id: 202
+  url: https://github.com/makura-games/fish-station/pull/643
+- author: KrytoiChuvaaak
+  time: '2026-11-25T23:04:57.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Добавлено отображение правил антагонистов при получении роли и в меню призрачных ролей.
+  id: 203
+  url: https://github.com/makura-games/fish-station/pull/631
+- author: Kaiten
+  time: '2026-11-27T00:11:00.0000000+00:00'
+  changes:
+  - type: Add
+    message: Апстрим Санрайз (26.11.2026)
+  id: 204
+  url: https://github.com/makura-games/fish-station/pull/705
+- author: Endennsss
+  time: '2026-11-29T18:05:30.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлена сварка гридов
+  id: 205
+  url: https://github.com/makura-games/fish-station/pull/518
+- author: Kaiten
+  time: '2026-11-29T18:07:25.0000000+00:00'
+  changes:
+  - type: Add
+    message: В аплинки ОБР и Синего Щита добавлена категория «Ближний бой».
+  - type: Add
+    message: Добавлен штурмовой молот и виброклинок ВК-3 (с переключением между режущим и бронебойным режимами) — по 20 БК в аплинке ОБР и по 18 БК у Синего Щита.
+  - type: Add
+    message: В секцию «Ближний бой» аплинков ОБР и Синего Щита добавлены таран (11 БК) и стальная дубинка (2 БК).
+  id: 206
+  url: https://github.com/makura-games/fish-station/pull/593
+  media:
+  - url: https://github.com/user-attachments/assets/53b54b2a-efcc-4c8d-8692-79ab3c626ae1
+    description: image
+- author: TiFeRi
+  time: '2026-11-29T18:33:49.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Удаление требования пола ядерки.
+  - type: Tweak
+    message: Свет от ядерки сделан более заметным.
+  - type: Tweak
+    message: Подкручена сила взрыва.
+  id: 207
+  url: https://github.com/makura-games/fish-station/pull/667
+- author: TiFeRi
+  time: '2026-11-29T18:42:26.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавление и активация дефектов речи при повреждениях кпб, по аналогии с боргами.
+  id: 208
+  url: https://github.com/makura-games/fish-station/pull/672
+- author: TiFeRi
+  time: '2026-11-29T18:49:00.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Консоль управления робототехникой теперь позволяет управлять боргами.
+  id: 209
+  url: https://github.com/makura-games/fish-station/pull/696
+- author: TiFeRi
+  time: '2026-11-29T18:51:44.0000000+00:00'
+  changes:
+  - type: Remove
+    message: Отключено настроение.
+  id: 210
+  url: https://github.com/makura-games/fish-station/pull/697
+- author: Kaiten
+  time: '2026-11-29T18:52:03.0000000+00:00'
+  changes:
+  - type: Add
+    message: Активные энергетические барьеры теперь получают 25 ед. электро-урона при попадании под ЭМИ (75 ед. по барьеру с учётом 300% урона от электро ныне).
+  - type: Add
+    message: Добавлен компонент EmpVulnerableComponent, который позволяет настроить получение урона цели от ЭМИ.
+  - type: Tweak
+    message: 'Все энергетические барьеры теперь получают 100% урона от всех типов (вместо 80%) и 300% урона от Электро(вместо 160%). Теперь эффективный запас прочности по обычному урону (гипербатарейка): BT-21b "Барьер" — 720, кроваво-красный поясной генератор щита — 720, BR-50c "Бастион" — 1200, BR-40c "Черепаха" — 900 с гипербатарейкой, кроваво-красный наспинный генератор щита — ~2067 (штатная энергоячейка), бронированная мантия — 50.'
+  id: 211
+  url: https://github.com/makura-games/fish-station/pull/704
+- author: Kaiten
+  time: '2026-11-29T18:52:35.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Киборгу ОБР выдана улучшенная бронепластина Mk2.
+  - type: Tweak
+    message: В оружейном модуле киборга ОБР вторая импульсная винтовка заменена на Лектер-Б под патроны FMJ (30 выстрелов, перезарядка 1 выстрел/с).
+  - type: Add
+    message: В оружейный модуль киборга ОБР добавлена тяжёлая ионная пушка.
+  - type: Add
+    message: На шаттлы ОБР Red (1), Gamma (2) и РХБЗЗ (1) добавлен спаун киборгов ОБР (те что вызываются геймрулом и консолью, а не кнопками на ЦК).
+  id: 212
+  url: https://github.com/makura-games/fish-station/pull/710
+- author: NekutGit
+  time: '2026-11-29T21:54:04.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлено ПНВ для тарантулов и пауков-клоунов.
+  - type: Add
+    message: Добавлено лечение для тарантулов и пауков-клоунов от поедания сырой пищи или органов.
+  - type: Tweak
+    message: Тарантулы и пауки-клоуны теперь умеют откладывать яйца в местах с паутиной из которых будут вылупляться новые тарантулы или пауки-клоуны.
+  id: 213
+  url: https://github.com/makura-games/fish-station/pull/695
+  media:
+  - url: https://github.com/user-attachments/assets/c8517606-d1fd-4882-a9b4-f38d7449cd87
+    description: изображение
+- author: deathframe
+  time: '2026-11-29T22:09:48.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлены плюшевые тулбоксы с шансом спавна в технических шкафчиках.
+  id: 214
+  url: https://github.com/makura-games/fish-station/pull/635
+- author: RendellDays
+  time: '2026-12-01T20:34:06.0000000+00:00'
+  changes:
+  - type: Fix
+    message: Исправлено отображение спрайта надетых при спавне перчаток при широкой атаке (ПКМ).
+  id: 215
+  url: https://github.com/makura-games/fish-station/pull/716
+- author: Kaiten
+  time: '2026-12-03T17:09:38.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлена технология 3-го тира «Продвинутые чистящие средства» (ветка сервис, 10000 очков), открывающая чистящий гранатомет и супер-чистящие снаряды к нему.
+  - type: Add
+    message: Добавлен гражданский гранатомёт «Гидра» на 6 зарядов, совместимый только с чистящими гранатами.
+  - type: Add
+    message: Добавлены ручная супер-чистящая граната и супер-граната с очищающим газом для гранатомёта — они выпускают особую пену, которая очищает поверхности и уничтожает незакреплённый мусор.
+  - type: Add
+    message: В аплинк ОБР добавлена супер-граната с очищающим газом за 1 кристаллит; в автолат и протолат также добавлена печать обычных гранат с очищающим газом.
+  - type: Tweak
+    message: Стандартный гранатомёт «Гидра» (ОБР уборщик) теперь по умолчанию заряжен супер-гранатами с очищающим газом.
+  - type: Tweak
+    message: Обычные гранаты с очищающим газом для гранатомёта больше не наносят тупой урон, а длительность и объём их пены увеличены (с 3.5 до 7 и с 30 до 50 соответственно).
+  id: 216
+  url: https://github.com/makura-games/fish-station/pull/463
+- author: Aura-Bazara
+  time: '2026-12-04T09:00:21.0000000+00:00'
+  changes:
+  - type: Fix
+    message: Работа геймрулов на цк
+  id: 217
+  url: https://github.com/makura-games/fish-station/pull/605
+- author: Aura-Bazara
+  time: '2026-12-09T21:34:04.0000000+00:00'
+  changes:
+  - type: Add
+    message: Скафандр КМа
+  id: 218
+  url: https://github.com/makura-games/fish-station/pull/612
+  media:
+  - url: https://github.com/user-attachments/assets/98248e0a-9ab7-47e0-b155-028031b8929d
+    description: изображение
+  - url: https://github.com/user-attachments/assets/da50d4a3-c27f-4ad5-b99d-381ebe83e5f9
+    description: изображение
+- author: Pifagor, Kaiten
+  time: '2026-12-03T23:15:18.0000000+00:00'
+  changes:
+  - type: Add
+    message: 'Тестирование - Консоль надзора ДСО — наблюдение за станцией и временный удалённый контроль систем как у СИИ, с блэкаутом и объявлением.
+
+      - add Новый дополнительный код "Надзор", вводимый ДСО после перехвата управления станцией.'
+  id: 219
+  url: https://github.com/makura-games/fish-station/pull/627
+- author: Endennsss
+  time: '2026-12-04T09:03:23.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Новый интерфейс консоли изучений РНД.
+  id: 220
+  url: https://github.com/makura-games/fish-station/pull/678
+  media:
+  - url: https://github.com/user-attachments/assets/af86d692-dd44-449e-83b3-b6ebd5354208
+    description: изображение
+  - url: https://github.com/user-attachments/assets/2d9a2023-72eb-402a-b8fe-7ce4aff3fb8f
+    description: изображение
+- author: NekutGit, Kaiten
+  time: '2026-12-10T16:09:18.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлен доступ офицера спецопераций (ОСО); он выдан карте ОСО и защищает консоли БСА, связи ДСО/ОСО и вызова ОБР ЦК (вместе с защитой консолей от взлома).
+  - type: Remove
+    message: Удалён доступ оператора БСА — на консоли БСА вместо него требуется доступ офицера спецопераций.
+  - type: Tweak
+    message: На консоли БСА ручная настройка параметров взрыва заменена на выбор одного из трёх пресетов («Фугасный», «Осколочно-фугасный», «Кластерный»), а перезарядка между выстрелами увеличена с 1 до 5 минут.
+  - type: Tweak
+    message: 'Скорректированы параметры снарядов БСА и ЛЦУ БСА: «Фугасный» — интенсивность 2000 и наклон 15, «Осколочно-фугасный» — интенсивность 1700 без создания разгермы, «Кластерный» — интенсивность 3300. По итогу ослаблены все немного по урону.'
+  - type: Tweak
+    message: ЛЦУ БСА убран из снаряжения лидеров отрядов ОБР Amber, Red и РХБЗЗ (оставлен только лидеру отряда Gamma).
+  - type: Tweak
+    message: Система наведения БСА привязана к выбранному объекту на радаре и позволяет наводиться только на секторы станции и шаттлы в секторе, у которых не выключен IFF (опознование).
+  - type: Fix
+    message: Исправлена проверка доступа на консоли БСА для всех действий управления огнём и наведением.
+  - type: Fix
+    message: Исправлен расход энергии блюспейс артиллерии.
+  id: 221
+  url: https://github.com/makura-games/fish-station/pull/706
+  media:
+  - url: https://github.com/user-attachments/assets/8397e91b-f479-4eb5-9e05-71db0d43a029
+    description: image
+- author: NekutGit
+  time: '2026-12-04T11:30:13.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлена экипировка и снаряжение MARSOC с уникальными текстурами включающая в себя униформу, герметичный шлем со встроенным ПНВ и сменой голоса, лёгкую/тяжелую броню и джаггернаута.
+  - type: Add
+    message: Добавлены роли оперативников MARSOC с подкожными и кибернетическими имплантами.
+  id: 222
+  url: https://github.com/makura-games/fish-station/pull/712
+  media:
+  - url: https://github.com/user-attachments/assets/1622e005-cece-4bb0-ac54-f99e630d1d2a
+    description: изображение
+- author: ВАШЕ_ИМЯ
+  time: '2026-12-03T16:44:46.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Обновлен mothership ксеноборгов. Теперь он опасен для их врагов!
+  id: 223
+  url: https://github.com/makura-games/fish-station/pull/713
+- author: Wqsa
+  time: '2026-12-03T23:27:11.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлено ТТС Twitch королю крыс и его гвардейцам
+  id: 224
+  url: https://github.com/makura-games/fish-station/pull/714
+- author: Kaiten
+  time: '2026-12-03T15:51:03.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Термалы теперь обновляют новых врагов чутка реже и с дистанции 24 тайла вместо 32.
+  - type: Tweak
+    message: Для ДМ арены добавлена синхронизация адекватная с серверов и таймер на клиенте, который показывает, когда включится арена. А то был рассинрон до этого и когда арена была готова не всегда была доступна кнопка.
+  - type: Fix
+    message: Попытка оптимизоровать код термалов и КПБ.
+  - type: Fix
+    message: Исправление шардов для разработчиков.
+  id: 225
+  url: https://github.com/makura-games/fish-station/pull/715
+- author: Kaiten
+  time: '2026-12-03T23:12:42.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: 'Снижен урон виброклинка VK-3 ОБР: с 40 до 30 режущего урона в обычном режиме и с 25 до 20 (+ разделение теперь на 10 уколами и 10 термой) в бронебойном.'
+  - type: Tweak
+    message: Дальность атаки виброклинка VK-3 ОБР снижена на 20%, ширина в инвентаре увеличена на 2 клетки (теперь не влезет в сумку).
+  - type: Tweak
+    message: 'Ослаблен штурмовой молот ОБР: дальность атаки уменьшена с 2 до 1.75 (до уровня тарана), бонус урона ушибами при двуручном хвате снижен с 35 до 30, а микро оглушение с откидыванием работает теперь исправно только на двуручном хвате.'
+  - type: Tweak
+    message: Скорость автоперезарядки патронов FMJ у Лектер-Б киборга ОБР снижена с 1 до 0.5 выстрела в секунду. Полный магазин теперь заряжается за минуту, а не 30 секунд.
+  id: 226
+  url: https://github.com/makura-games/fish-station/pull/717
+- author: TiFeRi
+  time: '2026-12-04T09:28:18.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Баф ноктюрина
+  id: 227
+  url: https://github.com/makura-games/fish-station/pull/719
+- author: RendellDays
+  time: '2026-12-08T20:19:46.0000000+00:00'
+  changes:
+  - type: Fix
+    message: Монеты сокровищ (железная, серебряная, золотая, адамантиновая, алмазная) снова принимаются консолью чёрного рынка пиратов.
+  id: 228
+  url: https://github.com/makura-games/fish-station/pull/721
+- author: Kaiten
+  time: '2026-12-09T19:02:17.0000000+00:00'
+  changes:
+  - type: Add
+    message: 'В аплинк Синего Щита добавлена эксклюзивная система случайных скидок (минимальной итоговой ценой 1 БК/К и корректировкой отображаемого процента для товаров стоимостью от 2 до 13 БК/К включительно): 1 скидка на огнестрел, 1 на лазеры, 1 на медицину, 1 на инженерию, 1 на экипировку и 3 на боеприпасы.'
+  - type: Add
+    message: В раздел ближнего боя аплинков ОБР и Синего Щита добавлены урановое копьё (1 БК) и тактический топор (2 БК), а в раздел медицины — медицинский подсумок НаноТрейзен (2 К).
+  - type: Tweak
+    message: Оперативник Синий Щит (станционный) вновь требует ВЛ для игры.
+  - type: Tweak
+    message: В аплинке Синего Щита снижена стоимость наборов WT550b и Дрозд Мк2 до 7 БК, лазерного карабина IK-60 до 11 БК, автомендеров травм и ожогов до 7 К, а переносного зарядного устройства — до 14 К.
+  - type: Tweak
+    message: В аплинках ОБР и Синего Щита стоимость оптического термального сканера и генератора щита BR-50c «Бастион» установлена на 14 К, а персонального генератора щита BT-21b «Барьер» в аплинке ОБР — на 14 К.
+  - type: Tweak
+    message: В генераторы щита BR-50c «Бастион», BT-21b «Барьер» и оптический термальный сканер вместо гипер батарейки НаноТрейзен теперь устанавливается батарейка высокой ёмкости.
+  - type: Tweak
+    message: Стоимость штурмового молота и виброклинка ВК-3 в аплинке Синего Щита повышена до 20 БК, а в аплинке ОБР — до 25 БК.
+  - type: Remove
+    message: Штурмовой молот и виброклинок ВК-3 убраны из аплинков ОБР Амбер, Ред и РХБЗЗ (остались в отрядах Гамма).
+  - type: Fix
+    message: В гарнитуре обучения связи явно прописаны ключи общей и инженерной частот.
+  id: 229
+  url: https://github.com/makura-games/fish-station/pull/724
+  media:
+  - url: https://github.com/user-attachments/assets/4dbc2016-ffb3-4099-a524-9be0749f1233
+    description: image
+- author: TiFeRi
+  time: '2026-12-08T20:18:21.0000000+00:00'
+  changes:
+  - type: Fix
+    message: Различные исправление на Ирефите.
+  id: 230
+  url: https://github.com/makura-games/fish-station/pull/725
+- author: Kaiten
+  time: '2026-12-10T08:35:50.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Абдукторы и космический ниндзя переведены в категорию малых антагонистов рассказчика, их стоимость увеличена (до 100 и 150 соответственно).
+  - type: Tweak
+    message: Событие болезни перенесено в категорию крупных событий и по-прежнему может произойти не чаще одного раза за раунд.
+  - type: Tweak
+    message: Для всех антагонистов рассказчика установлен единый максимальный порог стресса экипажа (75) — при более высоком стрессе новые угрозы не запускаются.
+  - type: Fix
+    message: Выбор целевой крупной угрозы рассказчика теперь учитывает настроенные веса событий, а не выбирается равновероятно.
+  id: 231
+  url: https://github.com/makura-games/fish-station/pull/726
+- author: NekutGit
+  time: '2026-12-09T18:28:07.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлена новая портативная консоль исследований в шкафу научного руководителя.
+  id: 232
+  url: https://github.com/makura-games/fish-station/pull/729
+  media:
+  - url: https://github.com/user-attachments/assets/03cccacb-df59-4774-a0dd-cfe8f823eb3e
+    description: изображение
+- author: pixar
+  time: '2026-12-09T15:59:19.0000000+00:00'
+  changes:
+  - type: Add
+    message: Новые шаттлы для утилизаторов
+  id: 233
+  url: https://github.com/makura-games/fish-station/pull/730
+  media:
+  - url: https://github.com/user-attachments/assets/11611ddb-2072-41c3-93aa-4d06b2f21f5e
+    description: sausage
+  - url: https://github.com/user-attachments/assets/b696985c-0e08-4a97-8886-bab6e1424bd1
+    description: asteroid
+  - url: https://github.com/user-attachments/assets/9930ef6d-2787-4ce1-a7da-46156035f553
+    description: circle
+  - url: https://github.com/user-attachments/assets/065676f2-bc00-4b0d-9e4e-3b5d7a6fd673
+    description: dih
+  - url: https://github.com/user-attachments/assets/095e34d8-8a56-4c17-832f-985ee3740dad
+    description: fish
+- author: KrytoiChuvaaak
+  time: '2026-12-09T22:09:01.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлена кастомизация снаряжения и оружия в лоадауте офицера ИСН (плащ-тренч, тяжёлый жилет, наспинный плащ, защитный скафандр за 50 часов; энерго-пистолет «судья», станнер-пулемёт, Лектер Мк2 и ИК-30).
+  - type: Tweak
+    message: Из сейфов и шкафов ИСН на картах убрано прочее оружие и батареи к нему — оставлены только скафандры и энерго-пистолеты «судья».
+  id: 234
+  url: https://github.com/makura-games/fish-station/pull/732
+- author: Kaiten
+  time: '2026-12-10T22:16:37.0000000+00:00'
+  changes:
+  - type: Add
+    message: Апстрим Санрайз (10.12.2026)
+  - type: Tweak
+    message: Силовые барьеры реворкнуты Санрайзом. Прошла эпоха.
+  id: 235
+  url: https://github.com/makura-games/fish-station/pull/733
+- author: Kaiten
+  time: '2026-12-12T22:22:08.0000000+00:00'
+  changes:
+  - type: Add
+    message: Апстрим Санрайз (12.12.2026)
+  id: 236
+  url: https://github.com/makura-games/fish-station/pull/743
+- author: TiFeRI
+  time: '2026-12-13T09:26:43.0000000+00:00'
+  changes:
+  - type: Add
+    message: Активация ротации шаттлов утилизаторов.
+  - type: Fix
+    message: Фиксы ЦК.
+  id: 237
+  url: https://github.com/makura-games/fish-station/pull/744
+- author: TiFeRi
+  time: '2026-12-13T11:37:50.0000000+00:00'
+  changes:
+  - type: Remove
+    message: Удалена замена ! в OwO-акценте.
+  id: 238
+  url: https://github.com/makura-games/fish-station/pull/739
+- author: KrytoiChuvaaak
+  time: '2026-12-13T12:04:31.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлен вывод правил антагониста в серверный чат после приветствия роли и блок правил в меню персонажа (на клавише U) ниже целей.
+  id: 239
+  url: https://github.com/makura-games/fish-station/pull/731
+- author: Kaiten
+  time: '2026-12-14T16:47:47.0000000+00:00'
+  changes:
+  - type: Add
+    message: Паукам добавлена способность «Высасывание питательных элементов» (с иконкой паука), позволяющая высасывать питательные вещества из трупов гуманоидов. Каждую секунду способность забирает у трупа по 2 ед. сытости и жажды, восполняя пауку по 1 ед. сытости и жажды; если сытость или жажда цели опускаются ниже 2 ед., процесс прекращается.
+  - type: Tweak
+    message: Укус пауков теперь дополнительно наносит 5 структурного урона (увеличена эффективность против объектов и боргов, теперь вместо 3 урона будет наносится чуть больше 4).
+  - type: Tweak
+    message: 'Скорректирован баланс кладки яиц пауков: минимальный порог сытости для откладывания увеличен с 20% до 60%, стоимость выросла с 35 до 50 ед. сытости, время самой кладки увеличено с 3 до 10 секунд, а способности кладки возвращена корректная иконка яйца.'
+  - type: Tweak
+    message: Время созревания паучьих яиц увеличено с 4 до 5 минут, а их модель повреждений заменена на органическую (вместо деревянной теперь они хуже держат огонь и не имеют плоской брони против тупого урона).
+  id: 240
+  url: https://github.com/makura-games/fish-station/pull/746
+- author: Kaiten
+  time: '2026-12-14T16:47:26.0000000+00:00'
+  changes:
+  - type: Add
+    message: Новые 2 цели для станции на изготовление боевых инъекторов.
+  id: 241
+  url: https://github.com/makura-games/fish-station/pull/748
+- author: Kaiten
+  time: '2026-12-14T16:56:38.0000000+00:00'
+  changes:
+  - type: Add
+    message: КПБ получили полный иммунитет к урону от холода.
+  - type: Tweak
+    message: Модуль EMP-экрана КПБ теперь даёт полный иммунитет к ЭМИ со сжиганием 25% текущего заряда батареи при срабатывании и снижает модификатор урона от электричества  до 1.0, пока активен.
+  id: 242
+  url: https://github.com/makura-games/fish-station/pull/747
+- author: Kaiten
+  time: '2026-12-14T22:24:29.0000000+00:00'
+  changes:
+  - type: Add
+    message: Апстрим санрайз (14.12.2026)
+  - type: Tweak
+    message: Нерфы Штурмового Молота ОБР в след нерфам всех таранов. Сильно порезаны урон, но и цена опущена.
+  id: 243
+  url: https://github.com/makura-games/fish-station/pull/749
+- author: TiFeRI
+  time: '2026-12-19T18:13:35.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Смена шаттла нюкерам.
+  id: 244
+  url: https://github.com/makura-games/fish-station/pull/758
+- author: TiFeRi
+  time: '2026-12-19T18:13:50.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Балансные правки мозершипа ксеноборгам.
+  id: 245
+  url: https://github.com/makura-games/fish-station/pull/759
+- author: pixar, TiFeRi, ASSC
+  time: '2026-12-19T18:14:53.0000000+00:00'
+  changes:
+  - type: Fix
+    message: На Сухарике добавлены зарядники батарей и исправлен холодильник у повара
+  - type: Fix
+    message: 'На Марафоне перенесён настенный банкомат с экрана; в меде: исправлены доступы на шлюзах, починен трубопровод, пополнен принтер'
+  - type: Fix
+    message: На Боксе НРу добавлена кнопка для переключения ставней
+  - type: Tweak
+    message: На Дельте изменён мед и суд
+  id: 246
+  url: https://github.com/makura-games/fish-station/pull/760
+  media:
+  - url: https://github.com/user-attachments/assets/c7dfac33-daa1-4b21-b395-31073798a977
+    description: image
+  - url: https://github.com/user-attachments/assets/b6dc6254-217f-4891-8ea4-19efbd65efcd
+    description: image
+  - url: https://github.com/user-attachments/assets/db0bc1d6-15b5-45e0-969c-e49b0d0313cc
+    description: image
+  - url: https://github.com/user-attachments/assets/4e73d006-df78-4c22-82d5-aeb9b357d618
+    description: image
+  - url: https://github.com/user-attachments/assets/407340ee-3cd6-45da-a772-b46e8daeb5fb
+    description: image
+- author: Kaiten
+  time: '2026-12-19T18:24:43.0000000+00:00'
+  changes:
+  - type: Fix
+    message: Фиксы уборочного гранатомета и гранат. Они теперь не ломает лампы и убирают корректно сломанные, не трогая нормальные
+  id: 247
+  url: https://github.com/makura-games/fish-station/pull/755
+- author: Kaiten
+  time: '2026-12-19T18:28:15.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлена плюшка некого вульпохейтера.
+  id: 248
+  url: https://github.com/makura-games/fish-station/pull/753
+- author: TiFeRi
+  time: '2026-12-19T20:50:40.0000000+00:00'
+  changes:
+  - type: Fix
+    message: Хотфиксики карт.
+  id: 249
+  url: https://github.com/makura-games/fish-station/pull/766
+- author: Pifagor
+  time: '2026-12-19T22:20:16.0000000+00:00'
+  changes:
+  - type: Add
+    message: Офицер следственного комитета доступен на Fish-картах станций.
+  id: 250
+  url: https://github.com/makura-games/fish-station/pull/765
+- author: Kaiten
+  time: '2026-12-19T22:44:08.0000000+00:00'
+  changes:
+  - type: Add
+    message: Апстрим Санрайз (19.12.2026)
+  id: 251
+  url: https://github.com/makura-games/fish-station/pull/754
+- author: Kaiten
+  time: '2026-12-19T22:47:00.0000000+00:00'
+  changes:
+  - type: Fix
+    message: Фиксы вызова ОБР через крио (консоль для вызова ОБР ЦК у ОСО).
+  - type: Tweak
+    message: Для вызова ОБР через консоль в крио добавлены киборги ОБР для красных, гамма и РХБЗЗ.
+  id: 252
+  url: https://github.com/makura-games/fish-station/pull/757
+- author: NekutGit
+  time: '2026-12-19T23:37:31.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлен новый имплант Нетраннер содержащий множество скриптов для саботажа которые продаются за уникальную валюту в нейро-терминале.
+  - type: Add
+    message: 'Добавлены новые элементы одежды Киберпанка: визор Нетраннера и его куртку.'
+  - type: Add
+    message: Добавлено кресло Нетраннера открывающий доступ к камерам и усиливающий работу нейронного интерфейса.
+  - type: Add
+    message: Добавлен новый набор Нетраннер в аплинк агента Синдиката по цене 15 ТК содержащий в себе имплант нейро-интерфейса, плату кресла Нетраннера, хладагентный пакет, инструкцию и фирменную куртку.
+  - type: Add
+    message: Добавлен киберпсихоз который показывает окружающим как часто человек пользуется имплантом Нетраннера.
+  id: 253
+  url: https://github.com/makura-games/fish-station/pull/698
+  media:
+  - url: https://github.com/user-attachments/assets/0da21c6d-d736-4f36-bbf2-880445916d73
+    description: Screenshot 2026-11-23 194106
+  - url: https://github.com/user-attachments/assets/f4c847ce-0303-41cd-958d-20739f1c631d
+    description: Screenshot 2026-11-24 010533
+  - url: https://github.com/user-attachments/assets/b483a74e-77f4-409b-a545-c719c1369cca
+    description: Screenshot 2026-11-24 005904
+  - url: https://github.com/user-attachments/assets/5fd378d9-d0d6-4cfb-8e7a-89c60ad8b42d
+    description: Screenshot 2026-11-23 210429
+  - url: https://github.com/user-attachments/assets/c332e6c1-ee58-4a7f-b081-7fd3bda7c058
+    description: Screenshot 2026-11-23 210210
+- author: Kaiten
+  time: '2026-12-21T20:36:54.0000000+00:00'
+  changes:
+  - type: Add
+    message: Апстрим Санрайз (21.12.2026)
+  id: 254
+  url: https://github.com/makura-games/fish-station/pull/771
+- author: NekutGit
+  time: '2026-12-21T20:54:24.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлено 240мм осадное орудие "Шариданг", аналог орудия "Левиафан" для НаноТрейзен.
+  id: 255
+  url: https://github.com/makura-games/fish-station/pull/767
+- author: Pifagor
+  time: '2026-12-21T22:31:58.0000000+00:00'
+  changes:
+  - type: Fix
+    message: Офицер СК больше не спавнится на ЦК из‑за отсутствия точки спавна на станции.
+  - type: Fix
+    message: Роли без Job/LateJoin маркера падают на крио/точки своей станции, а не на чужую карту.
+  - type: Fix
+    message: Cryo-fallback больше не использует ядро ИИ как точку для обычных ролей.
+  - type: Fix
+    message: Точки спавна офицера СК на Refinery и Packed перенесены в кабинет детектива.
+  id: 256
+  url: https://github.com/makura-games/fish-station/pull/773
+- author: NekutGit
+  time: '2026-12-22T11:11:52.0000000+00:00'
+  changes:
+  - type: Fix
+    message: Исправлено отображение киборгов Mk2 версий в роботехнической консоли, теперь кнопки отключения/уничтожения видны и для них.
+  id: 257
+  url: https://github.com/makura-games/fish-station/pull/774
+- author: Pifagor
+  time: '2026-12-22T23:21:29.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Обновлены спрайты формы, фуражки и плаща офицера СК.
+  id: 258
+  url: https://github.com/makura-games/fish-station/pull/770
+- author: TiFeRi
+  time: '2026-12-22T23:22:36.0000000+00:00'
+  changes:
+  - type: Fix
+    message: Возвращена, пропавшая из некоторых типов магазинов, категория лутбоксы.
+  - type: Fix
+    message: Возвращен лутбокс ящик суперприпасов нюкерам.
+  - type: Fix
+    message: Возвращен лутбокс ящик припасов агентам.
+  id: 259
+  url: https://github.com/makura-games/fish-station/pull/775
+- author: Kaiten
+  time: '2026-12-23T23:34:26.0000000+00:00'
+  changes:
+  - type: Fix
+    message: Эксплойты музыкальных инструментов.
+  id: 260
+  url: https://github.com/makura-games/fish-station/pull/778
+- author: TIFeRi
+  time: '2026-12-24T20:05:12.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Рассекречивание секреток.
+  - type: Fix
+    message: Фиксы разных шатликов.
+  id: 261
+  url: https://github.com/makura-games/fish-station/pull/779
+- author: TiFeRi
+  time: '2026-12-26T21:43:59.0000000+00:00'
+  changes:
+  - type: Add
+    message: Новый год на карты
+  id: 262
+  url: https://github.com/makura-games/fish-station/pull/781
+- author: Kaiten
+  time: '2026-12-27T20:29:11.0000000+00:00'
+  changes:
+  - type: Add
+    message: Апстрим санрайз (27.12.2026)
+  id: 263
+  url: https://github.com/makura-games/fish-station/pull/782
+- author: Kaiten
+  time: '2026-12-27T20:27:47.0000000+00:00'
+  changes:
+  - type: Fix
+    message: Агосты больше не ломают реплеи раундов.
+  id: 264
+  url: https://github.com/makura-games/fish-station/pull/783
+- author: Pifagor
+  time: '2026-12-30T19:51:16.0000000+00:00'
+  changes:
+  - type: Fix
+    message: У КПБ больше не пропадает кнопка смены голоса после заражения аномалией.
+  id: 265
+  url: https://github.com/makura-games/fish-station/pull/787
+- author: Pifagor
+  time: '2026-12-30T19:50:50.0000000+00:00'
+  changes:
+  - type: Fix
+    message: После входа через Ghost Character Spawner у персонажа больше не остаётся приписка с названием спавнера.
+  id: 266
+  url: https://github.com/makura-games/fish-station/pull/788
+- author: NekutGit
+  time: '2026-12-31T08:32:47.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлены 2 новых киборга для ДСО с уникальными текстурами, аналоги киборгов Горлекс.
+  - type: Add
+    message: Добавлены 2 новых меха "Нептун" для MARSOC с уникальными текстурами, улучшенные версии обычных мехов.
+  id: 267
+  url: https://github.com/makura-games/fish-station/pull/780
+  media:
+  - url: https://github.com/user-attachments/assets/fdc36c4c-041f-455c-b517-6ad2c6541abd
+    description: изображение
+- author: NekutGit
+  time: '2026-12-31T08:33:31.0000000+00:00'
+  changes:
+  - type: Remove
+    message: Лидеры ОБР Амбер/Красный и РХБЗЗ лишены ЛЦУ БСА. Остальное снаряжение остается без изменений.
+  id: 268
+  url: https://github.com/makura-games/fish-station/pull/789
+- author: TiFeRi
+  time: '2026-12-31T13:46:29.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Карты к НГ часть 2
+  id: 269
+  url: https://github.com/makura-games/fish-station/pull/790
+- author: Pifagor
+  time: '2026-12-31T13:51:06.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлены экспериментальные QoL-действия с сумками, машинами, ящиками, слотами и строительством.
+  - type: Add
+    message: 'Эти действия по умолчанию выключены. Их можно включить в настройках: Экстра, раздел «Экспериментальное», галочка «Экспериментальные QoL-параметры».'
+  id: 270
+  url: https://github.com/makura-games/fish-station/pull/769

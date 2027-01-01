@@ -60,6 +60,9 @@ public sealed partial class SunriseCCVars : CVars
     public static readonly CVarDef<float> TTSRadioVolume =
         CVarDef.Create("tts.radio_volume", 0.50f, CVar.CLIENTONLY | CVar.ARCHIVE);
 
+    public static readonly CVarDef<float> TTSAnnounceVolume =
+        CVarDef.Create("tts.announce_volume", 0.50f, CVar.CLIENTONLY | CVar.ARCHIVE);
+
     public static readonly CVarDef<string> TTSRadioEffect =
         CVarDef.Create("tts.radio_effect", "radio", CVar.SERVERONLY | CVar.ARCHIVE);
 
@@ -522,9 +525,18 @@ public sealed partial class SunriseCCVars : CVars
     /// <summary>
     ///     Должен ли каждый поздний игрок прибывать на своем маленьком шаттле.
     ///     Это альтернатива большому rolling arrivals shuttle.
+    ///     Если отключено, следует также отключить <see cref="ArrivalsIgnoreSpawnPriority"/>.
     /// </summary>
     public static readonly CVarDef<bool> ArrivalsSingleShuttle =
         CVarDef.Create("shuttle.arrivals_single_shuttle", true, CVar.SERVERONLY);
+
+    /// <summary>
+    ///     Игнорировать выбор криосна в профиле при появлении в начале раунда и при позднем входе.
+    ///     Профессии со своей сущностью по-прежнему используют точки появления в контейнерах.
+    ///     Должно быть включено вместе с <see cref="ArrivalsSingleShuttle"/>.
+    /// </summary>
+    public static readonly CVarDef<bool> ArrivalsIgnoreSpawnPriority =
+        CVarDef.Create("shuttle.arrivals_ignore_spawn_priority", true, CVar.SERVER | CVar.REPLICATED);
 
     /// <summary>
     ///     Карта для персонального arrivals shuttle.

@@ -177,8 +177,22 @@ public abstract partial class SharedStationAiSystem : EntitySystem
         // Similar to the inrange check but more optimised so server doesn't die.
         var targetXform = Transform(args.Target);
 
+        // Fish-start: поддерживаем межгридовую проверку BUI при AllowCrossGrid и релее на глаз
+        var actorXform = args.Actor.Comp;
+        if (TryComp<StationAiOverlayComponent>(args.Actor, out var overlay)
+            && overlay.AllowCrossGrid
+            && TryComp<RelayInputMoverComponent>(args.Actor, out var relay))
+        {
+            if (!TryComp(relay.RelayEntity, out TransformComponent? relayXform))
+                return;
+
+            actorXform = relayXform;
+        }
+
         // No cross-grid
-        if (targetXform.GridUid != args.Actor.Comp.GridUid)
+        // if (targetXform.GridUid != args.Actor.Comp.GridUid)
+        if (targetXform.GridUid != actorXform.GridUid)
+        // Fish-end
         {
             return;
         }
@@ -209,7 +223,10 @@ public abstract partial class SharedStationAiSystem : EntitySystem
             target = relay.RelayEntity;
         }
 
-        var targetXform = Transform(target);
+        // Fish-start: защищаемся от отсутствующей/удалённой сущности глаза на клиенте при PVS/предикте
+        if (!TryComp(target, out TransformComponent? targetXform))
+            return;
+        // Fish-end
 
         // No cross-grid
         if (targetXform.GridUid != Transform(args.User).GridUid && !ent.Comp.AllowCrossGrid)
@@ -227,7 +244,12 @@ public abstract partial class SharedStationAiSystem : EntitySystem
 
         var targetTile = Maps.LocalToTile(targetXform.GridUid.Value, grid, targetXform.Coordinates);
 
-        args.InRange = _vision.IsAccessible((targetXform.GridUid.Value, broadphase, grid), targetTile);
+        // Sunrise edit start - проверка дальности интерфейсов идёт в нескольких потоках, а буферы у зрения ИИ общие
+        lock (_vision)
+        {
+            args.InRange = _vision.IsAccessible((targetXform.GridUid.Value, broadphase, grid), targetTile);
+        }
+        // Sunrise edit end
     }
 
 

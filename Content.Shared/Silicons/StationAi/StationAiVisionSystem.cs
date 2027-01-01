@@ -82,6 +82,13 @@ public sealed partial class StationAiVisionSystem : EntitySystem
             if (!seed.Comp.Enabled)
                 continue;
 
+            // Fish-start: Отключённые, обесточенные или подавленные камеры не дают обзор ЦИИ.
+            if (_netrunnerDisruptionQuery.HasComp(seed) || _netrunnerEmpQuery.HasComp(seed))
+                continue;
+            if (_netrunnerCameraQuery.TryComp(seed, out var cam) && (!cam.Active || !_power.IsPowered(seed.Owner)))
+                continue;
+            // Fish-end
+
             if (seed.Comp.NeedsPower && !_power.IsPowered(seed.Owner))
                 continue;
 
@@ -120,7 +127,7 @@ public sealed partial class StationAiVisionSystem : EntitySystem
         _singleTiles.Clear();
         _job.Grid = (grid.Owner, grid.Comp2);
         _job.VisibleTiles = _singleTiles;
-        _parallel.ProcessNow(_job, _job.Data.Count);
+        _parallel.ProcessSerialNow(_job, _job.Data.Count); // Sunrise edit - под блокировкой нельзя ждать пул: его потоки могут стоять на этой же блокировке
 
         return _job.VisibleTiles.Contains(tile);
     }
@@ -168,6 +175,13 @@ public sealed partial class StationAiVisionSystem : EntitySystem
         {
             if (!seed.Comp.Enabled)
                 continue;
+
+            // Fish-start: Отключённые, обесточенные или подавленные камеры не дают обзор ЦИИ.
+            if (_netrunnerDisruptionQuery.HasComp(seed) || _netrunnerEmpQuery.HasComp(seed))
+                continue;
+            if (_netrunnerCameraQuery.TryComp(seed, out var cam) && (!cam.Active || !_power.IsPowered(seed.Owner)))
+                continue;
+            // Fish-end
 
             if (seed.Comp.NeedsPower && !_power.IsPowered(seed.Owner))
                 continue;

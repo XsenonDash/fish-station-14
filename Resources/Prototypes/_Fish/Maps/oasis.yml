@@ -1,6 +1,6 @@
 - type: gameMap
   id: FishOasis
-  mapName: 'Oasis'
+  mapName: 'Оазис'
   mapPath: /Maps/_Fish/Station/oasis.yml
   maxRandomOffset: 0
   randomRotation: false
@@ -56,6 +56,8 @@
           - Examination
           - StationGoalPolymorph
           - VirusFlesh
+          - FishAutoinjectors
+          - FishAutoinjectorsHard
         - type: StationJobs
           availableJobs:
             #command 5
@@ -100,6 +102,7 @@
             Warden: [ 1, 1 ]
             SeniorOfficer: [ 1, 1 ]
             Detective: [ 2, 2 ]
+            FishInvestigativeOfficer: [ 1, 1 ]
             Brigmedic: [ 1, 1 ]
             SecurityPilot: [ 1, 2 ]
             SecurityOfficer: [ 5, 5 ]

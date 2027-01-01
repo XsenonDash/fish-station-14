@@ -61,6 +61,7 @@
       settings: default
     mindRoles:
     - MindRoleGhostRoleSilicon
+    job: Borg # Fish-edit - проверка запрета профессии Borg для гостроли борга ОБР
   - type: GhostTakeoverAvailable
   - type: BorgTransponder
     disableProof: true
@@ -126,6 +127,10 @@
   - type: NightVision
     enabled: false
     action: ActionToggleNightVision
+  # Fish-start: выдаём киборгу ОБР бронепластину Mk2
+  - type: Loadout
+    prototypes: [ BorgArmorSiliconLoadoutMk2 ]
+  # Fish-end
 
 - type: entity
   id: BorgChassisSyndicateHeavy

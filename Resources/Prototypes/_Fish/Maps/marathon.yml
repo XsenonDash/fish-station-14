@@ -1,6 +1,6 @@
 - type: gameMap
   id: FishMarathon
-  mapName: 'Marathon'
+  mapName: 'Марафон'
   mapPath: /Maps/_Fish/Station/marathon.yml
   maxRandomOffset: 0
   randomRotation: false
@@ -56,6 +56,8 @@
           - Examination
           - StationGoalPolymorph
           - VirusFlesh
+          - FishAutoinjectors
+          - FishAutoinjectorsHard
         - type: StationJobs
           availableJobs:
             #command
@@ -100,6 +102,7 @@
             Warden: [ 1, 1 ]
             SeniorOfficer: [ 1, 1 ]
             Detective: [ 2, 2 ]
+            FishInvestigativeOfficer: [ 1, 1 ]
             Brigmedic: [ 2, 2 ]
             SecurityPilot: [ 1, 1 ]
             SecurityOfficer: [ 4, 4 ]

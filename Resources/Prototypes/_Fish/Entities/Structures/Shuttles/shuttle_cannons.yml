@@ -94,7 +94,7 @@
       path: /Audio/Weapons/Guns/Empty/empty.ogg
   - type: GunneryTrackable
   - type: BatteryAmmoProvider
-    proto: CartridgeAntiMaterielBlast
+    proto: CartridgeAntiMateriel
     fireCost: 10
   - type: Battery
     maxCharge: 50
@@ -166,7 +166,7 @@
       path: /Audio/Weapons/Guns/Empty/empty.ogg
   - type: GunneryTrackable
   - type: BatteryAmmoProvider
-    proto: CartridgeAntiMaterielBlast
+    proto: CartridgeAntiMateriel
     fireCost: 1
   - type: Battery
     maxCharge: 50
@@ -242,7 +242,7 @@
       path: /Audio/Weapons/Guns/Empty/empty.ogg
   - type: GunneryTrackable
   - type: BatteryAmmoProvider
-    proto: CartridgeAntiMaterielBlast
+    proto: CartridgeAntiMateriel
     fireCost: 1
   - type: Battery
     maxCharge: 100
@@ -1226,3 +1226,11 @@
       - PowerCage
   - type: StaticPrice
     price: 28000
+
+- type: entity
+  id: FishShuttleGunLeviathanNanotrasen
+  parent: ShuttleGunLeviathan
+  suffix: Fish, Nanotrasen
+  components:
+  - type: Sprite
+    sprite: _Fish/Objects/Weapons/Guns/Shuttleguns/Leviathan.rsi

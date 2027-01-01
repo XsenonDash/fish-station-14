@@ -1,4 +1,5 @@
 using Content.Shared.Damage;
+using Content.Shared.Damage.Prototypes;
 using Robust.Shared.Audio;
 using Robust.Shared.GameStates;
 using Robust.Shared.Prototypes;
@@ -13,17 +14,29 @@ public enum FishIpcVisionKind : byte
     Thermal,
 }
 
-/// <summary>Маркер хоста: частичная EMP-защита шасси.</summary>
+/// <summary>Маркер хоста: полный EMP-иммунитет с просадкой 25% батареи и снижением шока до 1.0.</summary>
 [RegisterComponent, NetworkedComponent]
 public sealed partial class FishIpcEmpScreenHostComponent : Component
 {
-    /// <summary>Множитель энергии EMP-урона (0.4 = −60%).</summary>
+    /// <summary>Множитель энергии EMP-урона (0 = полный иммунитет).</summary>
     [DataField]
-    public float DamageMultiplier = 0.4f;
+    public float DamageMultiplier = 0f;
 
     /// <summary>Не выставлять Disabled на EmpPulse при установленном экране.</summary>
     [DataField]
     public bool BlockDisable = true;
+
+    /// <summary>Доля текущего заряда батареи, сжигаемая при срабатывании экрана от EMP.</summary>
+    [DataField]
+    public float BatteryDrainFraction = 0.25f;
+
+    /// <summary>Набор модификаторов урона с Shock = 1.0 на время работы модуля.</summary>
+    [DataField]
+    public ProtoId<DamageModifierSetPrototype> ModifierSetId = "FishIpcEmpScreen";
+
+    /// <summary>Исходный набор модификаторов шасси до активации экрана.</summary>
+    [ViewVariables]
+    public ProtoId<DamageModifierSetPrototype>? StoredDamageModifierSetId;
 }
 
 /// <summary>Маркер хоста: ускоренная зарядка от ЛКП.</summary>
@@ -63,7 +76,7 @@ public sealed partial class FishIpcVocalModHostComponent : Component;
 public sealed partial class FishIpcWireInterfaceHostComponent : Component;
 
 /// <summary>Модуль пассивного хила (наноремонт / реактивный).</summary>
-[RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
+[RegisterComponent, NetworkedComponent, AutoGenerateComponentState, AutoGenerateComponentPause]
 public sealed partial class FishIpcPassiveHealModuleComponent : Component
 {
     [DataField(required: true)]
@@ -88,6 +101,9 @@ public sealed partial class FishIpcPassiveHealModuleComponent : Component
     /// <summary>Лечение применяется раз в секунду, а не крохами каждый тик.</summary>
     [ViewVariables]
     public float ApplyTimer;
+
+    [ViewVariables, AutoPausedField]
+    public TimeSpan? LastAccumulateTime;
 }
 
 /// <summary>Модуль: выдаёт HUD/зрение на хост при установке.</summary>
